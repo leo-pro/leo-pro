@@ -9,9 +9,6 @@
   <a href="https://www.linkedin.com/in/leonardoalvess/">
     <img src="https://img.shields.io/badge/linkedin-%23262626.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://instagram.com/leoalvesrr">
-    <img src="https://img.shields.io/badge/instagram-%23262626.svg?&style=for-the-badge&logo=instagram&logoColor=white" />        
-  </a>  
 </p>
 
 <h3>My Skills 🚀</h3>
